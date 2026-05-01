@@ -1,6 +1,10 @@
 # Sankhya
 
-Computation repository for Project Sankhya, a 4-year dual-track self-study in computational physics and AI/ML. This is where the code lives: simulations, numerical experiments, ML reproductions, and the flagship projects. The curriculum tracker at https://sankhya-app.vercel.app is the source of truth for what each node requires.
+Computation repository for Project Sankhya, a 4-year dual-track self-study in computational physics and AI/ML. This is where the code lives: simulations, numerical experiments, ML reproductions, and the flagship projects. The curriculum tracker at https://sankhya-app.vercel.app is the source of truth for what each node requires. 
+
+## A note on AI usage
+
+Claude is used in this repo strictly for boilerplate — argument parsing, plotting utilities, Dockerfile scaffolding, and similar repetitive setup. Everything substantive (model implementations, numerical methods, derivations, design decisions) is written by hand. Letting an LLM write the core code would defeat the entire point of a learning repo.
 
 ## Layout
 
