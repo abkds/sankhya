@@ -1,0 +1,42 @@
+[project]
+name = "sankhya"
+version = "0.1.0"
+description = "Computation repository for Project Sankhya — simulations, experiments, and ML code"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "sympy",
+    "jupyter",
+    "ipykernel",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch",
+    "jax[cpu]",
+    "transformers",
+    "datasets",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

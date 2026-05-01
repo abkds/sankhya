@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.uv/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Julia
+julia/Manifest.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# C/C++
+bin/
+*.o
+*.a
+*.so
+*.dylib
+
+# Jupyter
+.jupyter/
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data / outputs (add exceptions per project as needed)
+data/
+outputs/
+*.hdf5
+*.h5
+*.npy
+*.npz
+*.pt
+*.pkl
